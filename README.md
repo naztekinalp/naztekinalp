@@ -3,7 +3,7 @@
 
 ![muayenchungsan-muayenchungsanodau](https://user-images.githubusercontent.com/28827905/228081159-9ce3a335-681e-413d-accf-c80b97a3b211.gif)
 
-### 💅 I’m currently working as Lead Software QA Engineer / Team Lead.
+### 💅 I’m currently working as Software QA Team Lead.
 ### 🔭 I’m studying Master's in Engineering Management.
 ### 🌱 I’m currently learning AI.
 ### 💬 Ask me about software testing and Scrum.
