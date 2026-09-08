@@ -9,6 +9,5 @@
 ### 💬 Ask me about software testing and Scrum.
 ### 📫 How to reach me: https://www.linkedin.com/in/naztekinalp/
 ### 📝 Read my articles: https://medium.com/@naztekinalp
-### 🦄 Fun fact: I believe in unicorns.
 
 
