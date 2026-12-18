@@ -5,7 +5,6 @@
 
 ### 💅 I’m currently working as Software QA Team Lead.
 ### 🔭 I’m studying Master's in Engineering Management.
-### 🌱 I’m currently learning AI.
 ### 💬 Ask me about software testing and Scrum.
 ### 📫 How to reach me: https://www.linkedin.com/in/naztekinalp/
 ### 📝 Read my articles: https://medium.com/@naztekinalp
