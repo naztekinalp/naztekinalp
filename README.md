@@ -25,6 +25,10 @@ Computer Engineer focused on Quality Engineering, Test Automation, and AI-native
 - [ai-qa-playbook](https://github.com/naztekinalp/ai-qa-playbook) — AI-Native Quality Engineering playbook
 - [qa-lead-toolkit](https://github.com/naztekinalp/qa-lead-toolkit) — Practical QA Lead toolkit
 
+### Open Source Contributions
+- [confident-ai/deepeval](https://github.com/confident-ai/deepeval/pull/4373) — Removed deprecated `deepeval recommend metrics` CLI callouts across metric docs
+- [cucumber/cucumber-js](https://github.com/cucumber/cucumber-js/pull/3053) — Clarified `worldParameters` profile configuration across JSON, YAML, CommonJS, and ESM configs
+
 ### Writing
 **EPAM ProQuality Community**
 - [Essential Features In Test Management Tools](https://wearecommunity.io/communities/proquality/articles/5044)
