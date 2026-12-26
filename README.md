@@ -21,6 +21,7 @@ Computer Engineer focused on modern quality engineering, test automation, AI-ass
 `Cypress` `Selenium` `API Testing` `Java` `JavaScript` `Python` `Scrum` `Project Management` `ISTQB` `Claude Code` `AI/LLM for Testing & Dev`
 
 ### Featured Projects
+- [quality-command-center](https://github.com/naztekinalp/quality-command-center) — Unified Quality Command Center
 - [release-gate](https://github.com/naztekinalp/release-gate) — Release readiness scoring & Go/No-Go decision product
 - [ai-qa-copilot](https://github.com/naztekinalp/ai-qa-copilot) — Conversational AI QA assistant
 - [test-coverage-intelligence](https://github.com/naztekinalp/test-coverage-intelligence) — Risk-based coverage intelligence
