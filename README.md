@@ -2,7 +2,7 @@
 
 **QA Lead | Project Manager | ISTQB® Certified | AI-Native Quality & Development**
 
-Computer Engineer focused on modern quality engineering, test automation, AI-assisted development & testing, and project management. Currently leading a QA team and pursuing a Master's in Engineering Management.
+Computer Engineer focused on Quality Engineering, Test Automation, and AI-native Development. Currently working as a QA Lead and Project Manager, driving end-to-end delivery and release management.
 
 - 🚀 Building scalable quality processes with AI tools (LLM-powered test generation, smart regression, risk-based testing)
 - 🤖 Using AI-assisted coding tools daily (Claude Code, GitHub Copilot, etc.) to accelerate development and testing workflows
