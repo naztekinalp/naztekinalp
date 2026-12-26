@@ -13,7 +13,7 @@ Computer Engineer focused on Quality Engineering, Test Automation, and AI-native
 `Claude Code` `AI Agents` `Playwright` `Appium` `TypeScript` `Cucumber` `Jenkins` `Jira` `Git` `BrowserStack` `Scrum` `Project Management` `ISTQB`
 
 ### Certifications
-`ISTQB CTFL` `ISTQB CTFL-AT` `PSM I` `PSM II` `PSPO I` `PAL I` `PSPBM` `PPDV` `PSM-AI` `Salesforce AI Associate`
+`ISTQB CTFL`·`ISTQB CTFL-AT`·`PSM I`·`PSM II`·`PSPO I`·`PAL I`·`PSPBM`·`PPDV`·`PSM-AI`·`Salesforce AI Associate`
 
 ### Featured Projects
 - [release-light](https://github.com/naztekinalp/release-light) — AI-assisted release readiness (clear signal, less noise)
