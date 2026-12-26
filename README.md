@@ -21,12 +21,13 @@ Computer Engineer focused on modern quality engineering, test automation, AI-ass
 `Cypress` `Selenium` `API Testing` `Java` `JavaScript` `Python` `Scrum` `Project Management` `ISTQB` `Claude Code` `AI/LLM for Testing & Dev`
 
 ### Featured Projects
-- [qa-insights-dashboard](https://github.com/naztekinalp/qa-insights-dashboard) — Product-style QA Insights Dashboard (metrics, risk, release readiness)
-- [ai-test-generator](https://github.com/naztekinalp/ai-test-generator) — AI-powered Test Case Generator
-- [ai-qa-playbook](https://github.com/naztekinalp/ai-qa-playbook) — AI-Native Quality Engineering strategies & prompts
-- [qa-lead-toolkit](https://github.com/naztekinalp/qa-lead-toolkit) — Practical toolkit for QA Leads
-- [cypress-modern-examples](https://github.com/naztekinalp/cypress-modern-examples) — Clean modern Cypress examples
-- [api-testing-patterns](https://github.com/naztekinalp/api-testing-patterns) — Modern API testing patterns
+- [release-gate](https://github.com/naztekinalp/release-gate) — Release readiness scoring & Go/No-Go decision product
+- [ai-qa-copilot](https://github.com/naztekinalp/ai-qa-copilot) — Conversational AI QA assistant
+- [test-coverage-intelligence](https://github.com/naztekinalp/test-coverage-intelligence) — Risk-based coverage intelligence
+- [qa-insights-dashboard](https://github.com/naztekinalp/qa-insights-dashboard) — QA Insights Dashboard
+- [ai-test-generator](https://github.com/naztekinalp/ai-test-generator) — AI Test Case Generator
+- [ai-qa-playbook](https://github.com/naztekinalp/ai-qa-playbook) — AI-Native Quality Engineering playbook
+- [qa-lead-toolkit](https://github.com/naztekinalp/qa-lead-toolkit) — Practical QA Lead toolkit
 
 ---
 *Open to collaborations on quality engineering, test automation, and AI-assisted development & testing projects.*
