@@ -1,6 +1,6 @@
 # Hi, I'm Naz Tekinalp ✨
 
-**QA Lead & Project Manager | AI-Native Quality Engineering | ISTQB · Scrum**
+**QA Lead | Project Manager | AI-Native Quality Engineering | ISTQB · Scrum**
 
 Computer Engineer focused on Quality Engineering, Test Automation, and AI-native Development. Currently working as a QA Lead and Project Manager, driving end-to-end delivery and release management.
 
