@@ -36,25 +36,55 @@ Computer Engineer focused on Quality Engineering, Test Automation, and AI-native
 </tr>
 </table>
 
+---
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### Featured Projects
-- [release-light](https://github.com/naztekinalp/release-light) — AI-assisted release readiness (clear signal, less noise)
-- [quality-command-center](https://github.com/naztekinalp/quality-command-center) — Unified Quality Command Center
+- [release-light](https://github.com/naztekinalp/release-light) — AI-assisted release readiness
+- [quality-command-center](https://github.com/naztekinalp/quality-command-center) — Unified quality, risk & release view
 - [ai-qa-copilot](https://github.com/naztekinalp/ai-qa-copilot) — Conversational AI QA assistant
 - [test-coverage-intelligence](https://github.com/naztekinalp/test-coverage-intelligence) — Risk-based coverage intelligence
+
+</td>
+<td width="50%" valign="top">
+
+<br>
 - [qa-insights-dashboard](https://github.com/naztekinalp/qa-insights-dashboard) — QA Insights Dashboard
 - [ai-test-generator](https://github.com/naztekinalp/ai-test-generator) — AI Test Case Generator
 - [ai-qa-playbook](https://github.com/naztekinalp/ai-qa-playbook) — AI-Native Quality Engineering playbook
 - [qa-lead-toolkit](https://github.com/naztekinalp/qa-lead-toolkit) — Practical QA Lead toolkit
 
+</td>
+</tr>
+</table>
+
+---
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### Open Source Contributions
-- [appium/appium](https://github.com/appium/appium/pull/23410) — Fixed shared-object double-counting in `node.getObjectSize` with unit tests
-- [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas/pull/3360) — Updated LLM and embedding comparison tutorials to the current `TestsetGenerator` API
-- [confident-ai/deepeval](https://github.com/confident-ai/deepeval/pull/4373) — Removed deprecated `deepeval recommend metrics` CLI callouts across metric docs
-- [pact-foundation/pact-python](https://github.com/pact-foundation/pact-python/pull/1831) — Added Message Pacts guide for Pact Python v3+ (async/sync consumer & provider verification)
-- [cucumber/cucumber-js](https://github.com/cucumber/cucumber-js/pull/3053) — Clarified `worldParameters` profile configuration across JSON, YAML, CommonJS, and ESM configs
-- [CodeceptJS/CodeceptJS](https://github.com/codeceptjs/CodeceptJS/pull/6016) — Updated contributor test-server commands and fixed broken documentation links
-- [grafana/k6-docs](https://github.com/grafana/k6-docs/pull/2347) — Documented the `group_duration` built-in metric across v2.2.x–next
-- [Orange-OpenSource/hurl](https://github.com/Orange-OpenSource/hurl/pull/5527) — Updated deprecated `--ignore-asserts` CLI flag to `--no-assert` in test-running docs
+- [appium/appium](https://github.com/appium/appium/pull/23410) — Fixed shared-object double-counting
+- [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas/pull/3360) — Updated TestsetGenerator tutorials
+- [confident-ai/deepeval](https://github.com/confident-ai/deepeval/pull/4373) — Removed deprecated CLI callouts
+- [pact-foundation/pact-python](https://github.com/pact-foundation/pact-python/pull/1831) — Added Message Pacts guide
+
+</td>
+<td width="50%" valign="top">
+
+<br>
+- [cucumber/cucumber-js](https://github.com/cucumber/cucumber-js/pull/3053) — Clarified worldParameters config
+- [CodeceptJS/CodeceptJS](https://github.com/codeceptjs/CodeceptJS/pull/6016) — Fixed contributor docs
+- [grafana/k6-docs](https://github.com/grafana/k6-docs/pull/2347) — Documented group_duration metric
+- [Orange-OpenSource/hurl](https://github.com/Orange-OpenSource/hurl/pull/5527) — Updated CLI flag docs
+
+</td>
+</tr>
+</table>
 
 ---
 
