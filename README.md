@@ -12,9 +12,11 @@ Computer Engineer focused on modern quality engineering, test automation, AI-ass
 - 💼 Let's connect → [LinkedIn](https://www.linkedin.com/in/naztekinalp/)
 
 ### Currently
-- Leading a Software QA team as Team Lead
-- Applying Scrum and project management practices in delivery
-- Exploring AI-first QA approaches and AI-assisted development workflows (Claude Code etc.)
+- Leading a QA team and owning end-to-end delivery and release management
+- Established delivery processes, Git practices, and release governance from the ground up
+- Driving AI-native engineering (Claude Code, AI agent frameworks, PR impact analysis)
+- Building on low-code and AI app-generation platforms with vibe-coding workflows
+- Facilitating Scrum ceremonies and Agile practices
 - Studying Engineering Management (Master's)
 
 ### Tech & Tools
@@ -22,7 +24,7 @@ Computer Engineer focused on modern quality engineering, test automation, AI-ass
 
 ### Featured Projects
 - [quality-command-center](https://github.com/naztekinalp/quality-command-center) — Unified Quality Command Center
-- [release-gate](https://github.com/naztekinalp/release-gate) — Release readiness scoring & Go/No-Go decision product
+- [release-light](https://github.com/naztekinalp/release-light) — AI-assisted release readiness (clear signal, less noise)
 - [ai-qa-copilot](https://github.com/naztekinalp/ai-qa-copilot) — Conversational AI QA assistant
 - [test-coverage-intelligence](https://github.com/naztekinalp/test-coverage-intelligence) — Risk-based coverage intelligence
 - [qa-insights-dashboard](https://github.com/naztekinalp/qa-insights-dashboard) — QA Insights Dashboard
