@@ -1,4 +1,4 @@
-# Hi, I'm Naz Tekinalp 👋
+# Hi, I'm Naz Tekinalp ✨
 
 **QA Lead | Project Manager | ISTQB® Certified | AI-Native Quality & Development**
 
