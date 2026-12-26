@@ -1,4 +1,4 @@
-# Hi, I'm Naz Tekinalp ✨
+# Hey, I'm Naz ✨ 
 
 **QA Lead | Project Manager | AI-Native Quality Engineering | ISTQB® · Scrum™**
 
