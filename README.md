@@ -13,11 +13,28 @@ Computer Engineer focused on Quality Engineering, Test Automation, and AI-native
 - 📝 Writing about practical QA & testing → [Medium](https://medium.com/@naztekinalp)
 - 🌐 Portfolio → [LinkedIn](https://www.linkedin.com/in/naztekinalp/) | [naztekinalp.me](https://naztekinalp.me)
 
+---
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### Tech & Tools
-`Claude Code` `AI Agents` `Playwright` `Appium` `TypeScript` `Cucumber` `Jenkins` `Jira` `Git` `BrowserStack` `Scrum` `Project Management` `ISTQB`
+`Claude Code` `AI Agents` `Playwright` `Appium`  
+`TypeScript` `Cucumber` `Jenkins` `Jira` `Git`  
+`BrowserStack` `Scrum` `Project Management` `ISTQB`
+
+</td>
+<td width="50%" valign="top">
 
 ### Certifications
-`ISTQB CTFL`·`ISTQB CTFL-AT`·`PSM I`·`PSM II`·`PSPO I`·`PAL I`·`PSPBM`·`PPDV`·`PSM-AI`·`Salesforce AI Associate`
+`ISTQB CTFL` `ISTQB CTFL-AT`  
+`PSM I` `PSM II` `PSPO I` `PAL I`  
+`PSPBM` `PPDV` `PSM-AI` `Salesforce AI Associate`
+
+</td>
+</tr>
+</table>
 
 ### Featured Projects
 - [release-light](https://github.com/naztekinalp/release-light) — AI-assisted release readiness (clear signal, less noise)
@@ -39,19 +56,34 @@ Computer Engineer focused on Quality Engineering, Test Automation, and AI-native
 - [grafana/k6-docs](https://github.com/grafana/k6-docs/pull/2347) — Documented the `group_duration` built-in metric across v2.2.x–next
 - [Orange-OpenSource/hurl](https://github.com/Orange-OpenSource/hurl/pull/5527) — Updated deprecated `--ignore-asserts` CLI flag to `--no-assert` in test-running docs
 
-### Writing
-**EPAM ProQuality Community**
+---
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**EPAM ProQuality**
 - [Essential Features In Test Management Tools](https://wearecommunity.io/communities/proquality/articles/5044)
 - [Crafting Effective Bug Reports](https://wearecommunity.io/communities/proquality/articles/4526)
+
+</td>
+<td width="33%" valign="top">
 
 **The Test Tribe**
 - [Top 5 Functional Testing Tools for Automation](https://www.thetesttribe.com/blog/top-functional-testing-tools/)
 - [Selenium vs. Cypress](https://www.thetesttribe.com/blog/selenium-vs-cypress/)
 
-**Medium** ([all posts](https://medium.com/@naztekinalp))
+</td>
+<td width="33%" valign="top">
+
+**Medium** ([all](https://medium.com/@naztekinalp))
 - [You Can’t Test Everything. So What Should You Test?](https://medium.com/@naztekinalp/you-cant-test-everything-so-what-should-you-test-683832883812)
 - [From QA Engineer to QA Lead](https://medium.com/@naztekinalp/from-qa-engineer-to-qa-lead-what-really-changes-2c7a98fc1130)
 - [AI built the app in 10 minutes. Then the real work started.](https://medium.com/@naztekinalp/ai-built-the-app-in-10-minutes-then-the-real-work-started-f0b747ccbbd1)
+
+</td>
+</tr>
+</table>
 
 ---
 *Open to collaborations on quality engineering, test automation, and AI-assisted development & testing projects.*
