@@ -20,7 +20,7 @@ Computer Engineer focused on modern quality engineering, test automation, AI-ass
 - Studying Engineering Management (Master's)
 
 ### Tech & Tools
-`Playwright` `Appium` `TypeScript` `Cucumber` `Cypress` `Jenkins` `Jira` `Git` `Claude Code` `AI Agents` `Scrum` `Project Management` `ISTQB` `BrowserStack`
+`Claude Code` `AI Agents` `Playwright` `Appium` `TypeScript` `Cucumber` `Jenkins` `Jira` `Git` `BrowserStack` `Scrum` `Project Management` `ISTQB` `Cypress`
 
 ### Certifications
 `ISTQB CTFL` `ISTQB CTFL-AT` `PSM I` `PSM II` `PSPO I` `PAL I` `PSM-AI` `Salesforce AI Associate`
