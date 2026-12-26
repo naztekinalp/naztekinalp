@@ -37,6 +37,7 @@ Computer Engineer focused on Quality Engineering, Test Automation, and AI-native
 **Medium** ([all posts](https://medium.com/@naztekinalp))
 - [You Can’t Test Everything. So What Should You Test?](https://medium.com/@naztekinalp/you-cant-test-everything-so-what-should-you-test-683832883812)
 - [From QA Engineer to QA Lead](https://medium.com/@naztekinalp/from-qa-engineer-to-qa-lead-what-really-changes-2c7a98fc1130)
+- [AI built the app in 10 minutes. Then the real work started.](https://medium.com/@naztekinalp/ai-built-the-app-in-10-minutes-then-the-real-work-started-f0b747ccbbd1)
 
 ---
 *Open to collaborations on quality engineering, test automation, and AI-assisted development & testing projects.*
