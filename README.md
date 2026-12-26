@@ -16,7 +16,7 @@ Computer Engineer focused on modern quality engineering, test automation, AI-ass
 - Established delivery processes, Git practices, and release governance from the ground up
 - Driving AI-native engineering (Claude Code, AI agent frameworks, PR impact analysis)
 - Building on low-code and AI app-generation platforms with vibe-coding workflows
-- Facilitating Scrum ceremonies and Agile practices
+- Facilitating Agile practices
 - Studying Engineering Management (Master's)
 
 ### Tech & Tools
