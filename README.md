@@ -42,11 +42,11 @@ Computer Engineer focused on modern quality engineering, test automation, AI-ass
 - [Selenium vs. Cypress: Features, Advantages, and Limitations](https://www.thetesttribe.com/blog/selenium-vs-cypress/)
 
 **Medium** ([all posts](https://medium.com/@naztekinalp)):
-- You Can’t Test Everything. So What Should You Test?
-- From QA Engineer to QA Lead: What Really Changes?
-- Agile Testing in Real Life: What They Don’t Teach You in Courses
-- Building Stronger Bridges with Developers
-- Why “We’ll Test Later” Always Costs More
+- [You Can’t Test Everything. So What Should You Test?](https://medium.com/@naztekinalp/you-cant-test-everything-so-what-should-you-test-)
+- [From QA Engineer to QA Lead: What Really Changes?](https://medium.com/@naztekinalp/from-qa-engineer-to-qa-lead-what-really-changes-)
+- [Agile Testing in Real Life: What They Don’t Teach You in Courses](https://medium.com/@naztekinalp/agile-testing-in-real-life-what-they-dont-teach-you-in-courses-ff19dcaf3a17)
+- [Building Stronger Bridges with Developers](https://medium.com/@naztekinalp/building-stronger-bridges-with-developers-how-qa-can-improve-collaboration-0561ca32e063)
+- [Why “We’ll Test Later” Always Costs More](https://medium.com/@naztekinalp/why-well-test-later-always-costs-more-3a90b20f4d73)
 
 ---
 *Open to collaborations on quality engineering, test automation, and AI-assisted development & testing projects.*
