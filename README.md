@@ -7,7 +7,7 @@ Computer Engineer focused on Quality Engineering, Test Automation, and AI-native
 - 🚀 Building AI-powered quality processes and test automation workflows
 - 🤖 Using Claude Code and AI agents daily for development and testing
 - 📝 Writing about practical QA & testing → [Medium](https://medium.com/@naztekinalp)
-- 🌐 Portfolio → [naztekinalp.me](https://naztekinalp.me) | [LinkedIn](https://www.linkedin.com/in/naztekinalp/)
+- 🌐 Portfolio → [LinkedIn](https://www.linkedin.com/in/naztekinalp/) | [naztekinalp.me](https://naztekinalp.me)
 
 ### Tech & Tools
 `Claude Code` `AI Agents` `Playwright` `Appium` `TypeScript` `Cucumber` `Jenkins` `Jira` `Git` `BrowserStack` `Scrum` `Project Management` `ISTQB`
