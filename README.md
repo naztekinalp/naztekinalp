@@ -36,6 +36,11 @@ Computer Engineer focused on modern quality engineering, test automation, AI-ass
 - [qa-lead-toolkit](https://github.com/naztekinalp/qa-lead-toolkit) — Practical QA Lead toolkit
 
 ### Writing
+**EPAM ProQuality Community:**
+- [Essential Features In Test Management Tools](https://wearecommunity.io/communities/proquality/articles/5044)
+- [Crafting Effective Bug Reports: A Quick Guide](https://wearecommunity.io/communities/proquality/articles/4526)
+- [5 Chrome Extensions That Will Save Your Life As a QA Engineer](https://wearecommunity.io/communities/proquality/articles/4018)
+
 **The Test Tribe:**
 - [Top 5 Functional Testing Tools to Use for Automation in 2023](https://www.thetesttribe.com/blog/top-functional-testing-tools/)
 - [Top 7 Features To Look For In A Good Test Management Tool](https://www.thetesttribe.com/blog/test-management-tools-features/)
