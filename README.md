@@ -6,7 +6,7 @@ Computer Engineer focused on modern quality engineering, test automation, AI-ass
 
 - 🚀 Building scalable quality processes with AI tools (LLM-powered test generation, smart regression, risk-based testing)
 - 🤖 Using AI-assisted coding tools daily (Claude Code, GitHub Copilot, etc.) to accelerate development and testing workflows
-- 🛠️ Expertise: Test Automation (Cypress, Selenium, API testing), Scrum, Project Management, ISTQB, Quality Strategy, AI-Assisted Development
+- 🛠️ Expertise: Test Automation (Playwright, Appium, Cypress), Scrum, Project Management, ISTQB, Quality Strategy, AI-Assisted Development
 - 📝 Writing about practical QA & testing → [Medium](https://medium.com/@naztekinalp)
 - 🌐 Portfolio → [naztekinalp.me](https://naztekinalp.me)
 - 💼 Let's connect → [LinkedIn](https://www.linkedin.com/in/naztekinalp/)
@@ -20,11 +20,11 @@ Computer Engineer focused on modern quality engineering, test automation, AI-ass
 - Studying Engineering Management (Master's)
 
 ### Tech & Tools
-`Cypress` `Selenium` `API Testing` `Java` `JavaScript` `Python` `Scrum` `Project Management` `ISTQB` `Claude Code` `AI/LLM for Testing & Dev`
+`Playwright` `Appium` `TypeScript` `Cucumber` `Cypress` `Jenkins` `Jira` `Git` `Claude Code` `AI Agents` `Scrum` `Project Management` `ISTQB` `BrowserStack`
 
 ### Featured Projects
-- [quality-command-center](https://github.com/naztekinalp/quality-command-center) — Unified Quality Command Center
 - [release-light](https://github.com/naztekinalp/release-light) — AI-assisted release readiness (clear signal, less noise)
+- [quality-command-center](https://github.com/naztekinalp/quality-command-center) — Unified Quality Command Center
 - [ai-qa-copilot](https://github.com/naztekinalp/ai-qa-copilot) — Conversational AI QA assistant
 - [test-coverage-intelligence](https://github.com/naztekinalp/test-coverage-intelligence) — Risk-based coverage intelligence
 - [qa-insights-dashboard](https://github.com/naztekinalp/qa-insights-dashboard) — QA Insights Dashboard
