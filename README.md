@@ -35,5 +35,14 @@ Computer Engineer focused on modern quality engineering, test automation, AI-ass
 - [ai-qa-playbook](https://github.com/naztekinalp/ai-qa-playbook) — AI-Native Quality Engineering playbook
 - [qa-lead-toolkit](https://github.com/naztekinalp/qa-lead-toolkit) — Practical QA Lead toolkit
 
+### Writing
+Recent posts on [Medium](https://medium.com/@naztekinalp):
+
+- You Can’t Test Everything. So What Should You Test?
+- From QA Engineer to QA Lead: What Really Changes?
+- Agile Testing in Real Life: What They Don’t Teach You in Courses
+- Building Stronger Bridges with Developers
+- Why “We’ll Test Later” Always Costs More
+
 ---
 *Open to collaborations on quality engineering, test automation, and AI-assisted development & testing projects.*
