@@ -2,7 +2,7 @@
 
 **Software QA Team Lead | ISTQB® Certified | AI-Native Quality Engineering**
 
-Computer Engineer focused on modern quality engineering, test automation, AI-assisted testing strategies, and project management. Currently leading a QA team and pursuing a Master's in Engineering Management.
+Computer Engineer focused on modern quality engineering, test automation, AI-assisted testing strategies, and project management. Currently leading QA team and pursuing a Master's in Engineering Management.
 
 - 🚀 Building scalable quality processes with AI tools (LLM-powered test generation, smart regression, risk-based testing)
 - 🛠️ Expertise: Test Automation (Cypress, Selenium, API testing), Scrum, Project Management, ISTQB, Quality Strategy
