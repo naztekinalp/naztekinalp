@@ -11,14 +11,6 @@ Computer Engineer focused on Quality Engineering, Test Automation, and AI-native
 - 🌐 Portfolio → [naztekinalp.me](https://naztekinalp.me)
 - 💼 Let's connect → [LinkedIn](https://www.linkedin.com/in/naztekinalp/)
 
-### Currently
-- QA Lead & Project Manager — leading the QA team and owning end-to-end delivery and release management
-- Established delivery processes, Git practices, and release governance from the ground up
-- Driving AI-native engineering (Claude Code, AI agent frameworks, PR impact analysis)
-- Building on low-code and AI app-generation platforms with vibe-coding workflows
-- Facilitating Agile practices
-- Studying Engineering Management (Master's)
-
 ### Tech & Tools
 `Claude Code` `AI Agents` `Playwright` `Appium` `TypeScript` `Cucumber` `Jenkins` `Jira` `Git` `BrowserStack` `Scrum` `Project Management` `ISTQB`
 
