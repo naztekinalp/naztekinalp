@@ -1,7 +1,7 @@
 # Hey, I'm Naz ✨ 
 
 <p align="center">
-  <img src="assets/night-coding.gif" alt="Night coding" width="600">
+  <img src="assets/night-coding.gif" alt="Night coding" width="800">
 </p>
 
 **QA Lead | Project Manager | AI-Native Quality Engineering | ISTQB® · Scrum™**
