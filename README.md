@@ -12,7 +12,7 @@ Computer Engineer focused on modern quality engineering, test automation, AI-ass
 - 💼 Let's connect → [LinkedIn](https://www.linkedin.com/in/naztekinalp/)
 
 ### Currently
-- Leading a QA team and owning end-to-end delivery and release management
+- QA Lead & Project Manager — leading the QA team and owning end-to-end delivery and release management
 - Established delivery processes, Git practices, and release governance from the ground up
 - Driving AI-native engineering (Claude Code, AI agent frameworks, PR impact analysis)
 - Building on low-code and AI app-generation platforms with vibe-coding workflows
