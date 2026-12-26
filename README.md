@@ -26,8 +26,14 @@ Computer Engineer focused on Quality Engineering, Test Automation, and AI-native
 - [qa-lead-toolkit](https://github.com/naztekinalp/qa-lead-toolkit) — Practical QA Lead toolkit
 
 ### Open Source Contributions
+- [appium/appium](https://github.com/appium/appium/pull/23410) — Fixed shared-object double-counting in `node.getObjectSize` with unit tests
+- [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas/pull/3360) — Updated LLM and embedding comparison tutorials to the current `TestsetGenerator` API
 - [confident-ai/deepeval](https://github.com/confident-ai/deepeval/pull/4373) — Removed deprecated `deepeval recommend metrics` CLI callouts across metric docs
+- [pact-foundation/pact-python](https://github.com/pact-foundation/pact-python/pull/1831) — Added Message Pacts guide for Pact Python v3+ (async/sync consumer & provider verification)
 - [cucumber/cucumber-js](https://github.com/cucumber/cucumber-js/pull/3053) — Clarified `worldParameters` profile configuration across JSON, YAML, CommonJS, and ESM configs
+- [CodeceptJS/CodeceptJS](https://github.com/codeceptjs/CodeceptJS/pull/6016) — Updated contributor test-server commands and fixed broken documentation links
+- [grafana/k6-docs](https://github.com/grafana/k6-docs/pull/2347) — Documented the `group_duration` built-in metric across v2.2.x–next
+- [Orange-OpenSource/hurl](https://github.com/Orange-OpenSource/hurl/pull/5527) — Updated deprecated `--ignore-asserts` CLI flag to `--no-assert` in test-running docs
 
 ### Writing
 **EPAM ProQuality Community**
