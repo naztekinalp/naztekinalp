@@ -1,6 +1,6 @@
 # Hi, I'm Naz Tekinalp 👋
 
-**QA Team Lead | Project Manager | ISTQB® Certified | AI-Native Quality & Development**
+**QA Lead | Project Manager | ISTQB® Certified | AI-Native Quality & Development**
 
 Computer Engineer focused on modern quality engineering, test automation, AI-assisted development & testing, and project management. Currently leading a QA team and pursuing a Master's in Engineering Management.
 
