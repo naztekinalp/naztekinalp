@@ -58,6 +58,8 @@ Computer Engineer focused on Quality Engineering, Test Automation, and AI-native
 
 ---
 
+### Writing
+
 <table>
 <tr>
 <td width="33%" valign="top">
