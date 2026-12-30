@@ -40,11 +40,11 @@ PSPBM · PPDV · PSM-AI · Salesforce AI Associate
 
 - [microsoft/playwright](https://github.com/microsoft/playwright/pull/45031) — Fixed the codegen docs to use the correct `--viewport-size` option name (merged)
 - [pact-foundation/pact-python](https://github.com/pact-foundation/pact-python/pull/1831) — Added Message Pacts guide for Pact Python v3+ (async/sync consumer & provider verification) (merged)
-- [usebruno/bruno](https://github.com/usebruno/bruno/pull/10435) — Corrected WSDL import examples to use the `bru` CLI command (merged)
-- [appium/appium](https://github.com/appium/appium/pull/23410) — Fixed shared-object double-counting in `node.getObjectSize` with unit tests
-- [cypress-io/cypress](https://github.com/cypress-io/cypress/pull/35927) — Removed nonexistent `cy:open` and `test` scripts from the `@cypress/svelte` README
 - [cucumber/cucumber-js](https://github.com/cucumber/cucumber-js/pull/3053) — Clarified `worldParameters` profile configuration across JSON, YAML, CommonJS, and ESM
-- [grafana/k6-docs](https://github.com/grafana/k6-docs/pull/2347) — Documented the `group_duration` built-in metric
+- [webdriverio/webdriverio](https://github.com/webdriverio/webdriverio/pull/16692) — Updated the multi-remote examples guide to point to the working `examples/wdio/multiremote` setup
+- [SeleniumHQ/seleniumhq.github.io](https://github.com/SeleniumHQ/seleniumhq.github.io/pull/3072) — Added a tested JavaScript example for customizing waits
+- [cypress-io/cypress](https://github.com/cypress-io/cypress/pull/35927) — Removed nonexistent `cy:open` and `test` scripts from the `@cypress/svelte` README
+- [mobile-dev-inc/maestro-docs](https://github.com/mobile-dev-inc/maestro-docs/pull/220) — Documented that Android `launchApp` and `stopApp` use `am force-stop`
 - [confident-ai/deepeval](https://github.com/confident-ai/deepeval/pull/4373) — Removed deprecated CLI callouts across metric docs
 
 ### Featured Projects
